@@ -1,0 +1,150 @@
+[
+  {
+    "id": "rich-tu",
+    "title": "The BluePrint Series: A Fireside Chat with Rich Tu",
+    "date": "March 15, 2024",
+    "location": "New York City",
+    "shortDescription": "Join us for an intimate conversation with Rich Tu, the award-winning designer behind the official NY/NJ 2026 FIFA World Cup poster.",
+    "introduction": {
+      "title": "INTRODUCTION OF THIS EVENT",
+      "description": "Join us for an inspiring evening with Rich Tu, the award-winning designer behind the official NY/NJ 2026 FIFA World Cup poster, and a creative powerhouse known for his work with Nike, MTV, and culture-shaping campaigns across the globe."
+    },
+    "agenda": [
+      {
+        "time": "18:30 AM - 11:00 AM",
+        "title": "WELCOME AND OPENING",
+        "description": "Join us for an intimate evening with Rich Tu, the award-winning designer. Join us for an intimate evening with Rich Tu, the award-winning designer behind the official NY/NJ 2026 FIFA",
+        "location": "GROUND FLOOR"
+      },
+      {
+        "time": "18:30 AM - 11:00 AM",
+        "title": "WELCOME AND OPENING",
+        "description": "Join us for an intimate evening with Rich Tu, the award-winning designer. Join us for an intimate evening with Rich Tu, the award-winning designer behind the official NY/NJ 2026 FIFA",
+        "location": "GROUND FLOOR"
+      },
+      {
+        "time": "18:30 AM - 11:00 AM",
+        "title": "WELCOME AND OPENING",
+        "description": "Join us for an intimate evening with Rich Tu, the award-winning designer. Join us for an intimate evening with Rich Tu, the award-winning designer behind the official NY/NJ 2026 FIFA",
+        "location": "GROUND FLOOR"
+      },
+      {
+        "time": "18:30 AM - 11:00 AM",
+        "title": "WELCOME AND OPENING",
+        "description": "Join us for an intimate evening with Rich Tu, the award-winning designer. Join us for an intimate evening with Rich Tu, the award-winning designer behind the official NY/NJ 2026 FIFA",
+        "location": "GROUND FLOOR"
+      }
+    ],
+    "speakers": [
+      {
+        "name": "Rich Tu",
+        "title": "Designer",
+        "image": "/images/speaker1.jpg"
+      },
+      {
+        "name": "Love Malone",
+        "title": "Art Director, Nike",
+        "image": "/images/speaker2.jpg"
+      },
+      {
+        "name": "Milan Chaney",
+        "title": "CEO",
+        "image": "/images/speaker3.jpg"
+      }
+    ],
+    "eventDetails": {
+      "introTitle": "INTRODUCTION OF THIS EVENT",
+      "introDescription": "Presented as part of The Graduate's Blueprint Series, this fireside chat moderated by Love Malone, CEO of The Graduate—will dive into Rich's creative process, the stories behind his work, and how design continues to shape identity, storytelling, and the future of society.",
+      "pastEventsTitle": "OUR PAST EVENTS",
+      "pastEventsImages": [
+        "/images/event1.jpg",
+        "/images/event2.jpg",
+        "/images/event3.jpg"
+      ]
+    },
+    "faqs": [
+      {
+        "question": "WHAT IS THE SCHEDULE FOR THE EVENT?",
+        "answer": "The event runs from 6:30 PM to 9:00 PM, including registration, the fireside chat, Q&A session, and networking reception."
+      },
+      {
+        "question": "WHAT IS THE SCHEDULE FOR THE EVENT?",
+        "answer": "The event runs from 6:30 PM to 9:00 PM, including registration, the fireside chat, Q&A session, and networking reception."
+      }
+    ]
+  },
+  {
+    "id": "design-thinking",
+    "title": "The BluePrint Series: Design Thinking Workshop",
+    "date": "April 22, 2024",
+    "location": "San Francisco",
+    "shortDescription": "An immersive workshop exploring the fundamentals of design thinking with industry leaders from IDEO and Google Design.",
+    "introduction": {
+      "title": "INTRODUCTION OF THIS EVENT",
+      "description": "Dive deep into the world of design thinking with this hands-on workshop led by Sarah Chen from IDEO and Marcus Williams from Google Design. Learn how to apply human-centered design principles to solve complex problems."
+    },
+    "agenda": [
+      {
+        "time": "09:00 AM - 09:30 AM",
+        "title": "REGISTRATION AND BREAKFAST",
+        "description": "Check in and enjoy breakfast while networking with fellow designers and innovators.",
+        "location": "MAIN LOBBY"
+      },
+      {
+        "time": "09:30 AM - 11:00 AM",
+        "title": "DESIGN THINKING FUNDAMENTALS",
+        "description": "Learn the core principles of design thinking including empathy mapping, problem definition, and ideation techniques.",
+        "location": "CONFERENCE ROOM A"
+      },
+      {
+        "time": "11:00 AM - 12:30 PM",
+        "title": "HANDS-ON WORKSHOP",
+        "description": "Work in teams to apply design thinking methodologies to real-world challenges presented by our speakers.",
+        "location": "INNOVATION LAB"
+      },
+      {
+        "time": "12:30 PM - 02:00 PM",
+        "title": "PRESENTATIONS AND CLOSING",
+        "description": "Teams present their solutions followed by feedback from our expert panel and closing remarks.",
+        "location": "CONFERENCE ROOM A"
+      }
+    ],
+    "speakers": [
+      {
+        "name": "Sarah Chen",
+        "title": "Design Lead, IDEO",
+        "image": "/images/speaker1.jpg"
+      },
+      {
+        "name": "Marcus Williams",
+        "title": "Principal Designer, Google",
+        "image": "/images/speaker2.jpg"
+      },
+      {
+        "name": "Priya Patel",
+        "title": "UX Director, Airbnb",
+        "image": "/images/speaker3.jpg"
+      }
+    ],
+    "eventDetails": {
+      "introTitle": "INTRODUCTION OF THIS EVENT",
+      "introDescription": "This interactive workshop is designed for designers, product managers, and innovators looking to master design thinking methodologies. Through collaborative exercises and real-world case studies, you'll learn how to create user-centered solutions that drive meaningful impact.",
+      "pastEventsTitle": "OUR PAST EVENTS",
+      "pastEventsImages": [
+        "/images/event1.jpg",
+        "/images/event2.jpg",
+        "/images/event3.jpg"
+      ]
+    },
+    "faqs": [
+      {
+        "question": "WHAT SHOULD I BRING TO THE WORKSHOP?",
+        "answer": "Please bring a laptop, notebook, and an open mind. All workshop materials and supplies will be provided."
+      },
+      {
+        "question": "IS LUNCH PROVIDED?",
+        "answer": "Breakfast and snacks are provided. Lunch is not included, but there are many restaurants nearby for the break period."
+      }
+    ]
+  }
+]
