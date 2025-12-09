@@ -1,0 +1,92 @@
+.agenda {
+  padding: 120px 40px;
+  background: #fafafa;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.title {
+  font-size: 72px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 80px;
+  letter-spacing: -2px;
+}
+
+.timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.item {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 60px;
+  padding: 40px 0;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.item:last-child {
+  border-bottom: none;
+}
+
+.timeWrapper {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.time {
+  font-size: 16px;
+  font-weight: 700;
+  color: #000;
+  white-space: nowrap;
+}
+
+.connector {
+  flex: 1;
+  height: 2px;
+  background: #000;
+  margin-top: 12px;
+}
+
+.content {
+  padding-top: 0;
+}
+
+.itemTitle {
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+}
+
+.description {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #666;
+  margin-bottom: 15px;
+}
+
+.location {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: #000;
+}
+
+@media (max-width: 768px) {
+  .item {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .connector {
+    display: none;
+  }
+}
